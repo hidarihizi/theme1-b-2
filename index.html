@@ -3,44 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>店内マップ</title>
+    <title>Search</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h1>店内マップ</h1>
+    <h1>店内マップ</h1>
 
-<div id="map">
+    <form>
+        <label for="item-input">商品名</label>
+        <input id="item-input" name="item" type="text">
+        <button id="search-button" type="submit">検索</button>
+    </form>
 
-    <!-- 上段 -->
-    <div class="box drink-top">飲み物</div>
-    <div class="box bento-top">弁当</div>
+    <p>
+        売り場:
+        <span id="item-place"></span>
+    </p>
 
-    <!-- 左側 -->
-    <div class="box drink-left">飲み物</div>
-    <div class="box coop-bento">生協弁当</div>
+    <div id="map">
 
-    <!-- 中央 -->
-    <div class="box ice">アイス</div>
+        <!-- 上段 -->
+        <div class="box drink-top">飲み物</div>
+        <div class="box bento-top">弁当</div>
 
-    <!-- 棚 -->
-    <div class="rack snacks">お菓子</div>
-    <div class="rack stationery">文房具</div>
-    <div class="rack goods">雑貨</div>
+        <!-- 左側 -->
+        <div class="box drink-left">飲み物</div>
+        <div class="box coop-bento">生協弁当</div>
 
-    <!-- 下段 -->
-    <div class="box bread-left">パン</div>
+        <!-- 中央 -->
+        <div class="box ice">アイス</div>
 
-    <!-- 同志社コーナー -->
-    <div class="box doshisha">同志社コーナー</div>
+        <!-- 棚 -->
+        <div class="rack snacks">お菓子</div>
+        <div class="rack stationery">文房具</div>
+        <div class="rack goods">雑貨</div>
 
-    <!-- 本コーナー -->
-    <div class="box books">本コーナー</div>
+        <!-- 下段 -->
+        <div class="box bread-left">パン</div>
 
-    <!-- レジ -->
-    <div class="register">レジ</div>
+        <!-- レジ -->
+        <div class="register">レジ</div>
 
-</div>
+        <!-- 同志社コーナー -->
+        <div class="box doshisha">同志社コーナー</div>
+
+        <!-- 本コーナー -->
+        <div class="box books">本コーナー</div>
+
+    </div>
+
+    <script src="app.js"></script>
 
 </body>
 </html>
