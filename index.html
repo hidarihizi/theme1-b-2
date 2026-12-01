@@ -3,48 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Search</title>
+    <title>店内マップ</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <h1>Search</h1>
+<h1>店内マップ</h1>
 
-    <form>
-        <label for="item-input">商品名</label>
-        <input id="item-input" name="item" type="text">
-        <button id="search-button" type="submit">検索</button>
-    </form>
+<div id="map">
 
-    <p>売り場: <span id="item-place"></span></p>
+    <!-- 上段 -->
+    <div class="box drink-top">飲み物</div>
+    <div class="box bento-top">弁当</div>
 
-    <h2>店内マップ</h2>
+    <!-- 左側 -->
+    <div class="box drink-left">飲み物</div>
+    <div class="box coop-bento">生協弁当</div>
 
-    <div id="map">
+    <!-- 中央 -->
+    <div class="box ice">アイス</div>
 
-        <!-- 上の横列 -->
-        <div id="drink-pack" class="box drink-pack">紙パック飲み物</div>
-        <div id="sweets" class="box sweets">スイーツ</div>
-        <div id="sandwich" class="box sandwich">サンドイッチ</div>
-        <div id="rice" class="box rice">おにぎり・弁当</div>
+    <!-- 棚 -->
+    <div class="rack snacks">お菓子</div>
+    <div class="rack stationery">文房具</div>
+    <div class="rack goods">雑貨</div>
 
-        <!-- 左の縦列 -->
-        <div id="petdrink" class="box petdrink">ペットボトル飲み物</div>
-        <div id="bento" class="box bento">弁当</div>
-        <div id="bread" class="box bread">パン</div>
+    <!-- 下段 -->
+    <div class="box bread-left">パン</div>
 
-        <!-- 棚 -->
-        <div class="rack rack1"></div>
-        <div id="rack2" class="rack rack2">お菓子</div>
-        <div class="rack rack3"></div>
+    <!-- 同志社コーナー -->
+    <div class="box doshisha">同志社コーナー</div>
 
-        <!-- レジ -->
-        <div class="register">レジ</div>
+    <!-- 本コーナー -->
+    <div class="box books">本コーナー</div>
 
-    </div>
+    <!-- レジ -->
+    <div class="register">レジ</div>
 
-    <script src="app.js"></script>
+</div>
 
 </body>
 </html>
